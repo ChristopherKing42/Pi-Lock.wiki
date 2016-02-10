@@ -1,0 +1,1 @@
+Place a package file for the lynx browser on the pi and install it. Then curl northernpolarbears.com to get the contentkeeper, and then navigate to it in lynx.
